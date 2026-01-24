@@ -3,3 +3,4 @@ My second line
 Third line
 
 My new line
+My second new line
